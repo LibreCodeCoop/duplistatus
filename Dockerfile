@@ -1,7 +1,7 @@
 # duplistatus Dockerfile with integrated Docusaurus documentation
 # Cache bust: 2025-12-16-v2
 
-FROM node:alpine AS base
+FROM node:24-alpine AS base
 
 # Install pnpm globally at base
 RUN npm install -g pnpm@latest-10
